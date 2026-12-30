@@ -98,8 +98,13 @@ Submission evidence: `submissions/kaggle_late_submission.png`.
 | Official wMAE | 0.036415 | **0.020057** |
 | Balanced score (mean weighted MAE per target) | 0.0786 | **0.0488** |
 
-### Kaggle Late Submission
+### Assignment 2 – Kaggle Late Submission
 
-- Notebook: `submissions/kaggle_submission.ipynb`.
-- Public score: *pending*.
-- Private score: *pending*.
+| Kaggle score (lower is better) | Assignment 1 | Assignment 2 | Change |
+|---|---|---|---|
+| Public | 0.09759 | **0.06749** | −31 % |
+| Private | 0.11699 | **0.09370** | −20 % |
+
+- Submission status: Succeeded (after deadline).
+- Notebook: `submissions/kaggle_submission.ipynb`. Kaggle has no RDKit and runs submissions offline, so the notebook installs it from a dataset containing the `rdkit==2025.3.6` wheel.
+- Submission evidence: `submissions/kaggle_late_submission_a2.png`.
