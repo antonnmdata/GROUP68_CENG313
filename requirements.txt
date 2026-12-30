@@ -2,8 +2,9 @@ numpy
 pandas
 matplotlib
 seaborn
-scikit-learn
+scikit-learn>=1.6
 scipy
 jupyter
 ipykernel
 rdkit
+lightgbm
